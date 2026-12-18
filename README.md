@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Desarrollador+Backend+%2F+Software+Junior;T%C3%A9cnico+Superior+en+DAM+(IES+de+Teis);Java+%7C+Spring+Boot+%7C+Kotlin+%7C+Docker;Basado+en+Vigo%2C+Espa%C3%B1a" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Desarrollador+Backend+%2F+Software+Junior;T%C3%A9cnico+Superior+en+DAM+(IES+de+Teis);Java+%7C+Spring+Boot+%7C+Kotlin+%7C+Docker;Ubicado+en+Vigo%2C+Espa%C3%B1a" alt="Typing SVG" />
   </a>
 </p>
 
